@@ -1,1 +1,0 @@
-Welcome to the cmsc23300-2012-winter wiki!
