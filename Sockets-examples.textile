@@ -1,0 +1,112 @@
+h2. Data Structures
+
+bc.. struct sockaddr {
+    unsigned short    sa_family;
+    char              sa_data[14];
+}; 
+
+struct sockaddr_in {
+    short int          sin_family; 
+    unsigned short int sin_port;
+    struct in_addr     sin_addr;
+    unsigned char      sin_zero[8];
+};
+
+struct addrinfo {
+    int              ai_flags;
+    int              ai_family;
+    int              ai_socktype;
+    int              ai_protocol;
+    size_t           ai_addrlen;
+    struct sockaddr *ai_addr;
+    char            *ai_canonname;
+    struct addrinfo *ai_next;
+};
+
+p. Note that you do not need to declare these structs. These, and other network-related structures and functions, are declared in these header files:
+
+bc.. #include <sys/types.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <arpa/inet.h>
+#include <netdb.h>
+
+h2. Server
+
+bc.. int serverSocket;
+
+serverSocket = socket(PF_INET, SOCK_STREAM, IPPROTO_TCP);
+
+struct sockaddr_in serverAddr;
+
+memset(&serverAddr, 0, sizeof(serverAddr));
+ 
+serverAddr.sin_family = AF_INET;      // IPv4
+serverAddr.sin_port = htons(23300);   // TCP port number
+serverAddr.sin_addr.s_addr = INADDR_ANY;  // Bind to any address
+
+bind(serverSocket, 
+     (struct sockaddr *) &serverAddr, 
+     sizeof(serverAddr))
+
+listen(serverSocket, 5)
+
+int clientSocket;
+struct sockaddr_in clientAddr;
+socklen_t sinSize = sizeof(struct sockaddr_in);
+ 
+clientSocket = accept(serverSocket, 
+                      (struct sockaddr *) &clientAddr,
+                      &sinSize)) 
+
+char *msg = "Hello, socket!\n";
+
+send(clientSocket, msg, strlen(msg), 0)
+
+close(clientSocket);
+
+close(serverSocket);
+
+h2. Client
+
+bc.. struct addrinfo hints, *res, *p;
+
+memset(&hints, 0, sizeof(hints));
+hints.ai_family = AF_UNSPEC;
+hints.ai_socktype = SOCK_STREAM;
+
+getaddrinfo("localhost", "23300", &hints, &res)
+
+for(p = res;p != NULL; p = p->ai_next) 
+{
+    /* ... */
+}
+
+/* Assume the addrinfo we want is in variable "ai"
+   (type: addrinfo*) */
+
+int clientSocket;
+
+clientSocket = socket(ai->ai_family, 
+                      ai->ai_socktype, 
+                      ai->ai_protocol)
+
+/* In this case, the above turns out to be:
+
+clientSocket = socket(PF_INET, 
+                      SOCK_STREAM, 
+                      IPPROTO_TCP);
+*/
+
+connect(clientSocket, 
+        ai->ai_addr,    // sockaddr*
+        ai->ai_addrlen  // socklen_t
+       )
+
+char buffer[50];
+int nbytes;
+
+nbytes = recv(clientSocket, buffer, 49, 0);
+
+buffer[nbytes] = '\0'
+printf(buffer);
