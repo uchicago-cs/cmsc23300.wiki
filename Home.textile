@@ -4,9 +4,9 @@ h2. Projects
 ** "Project specification":https://github.com/downloads/uchicago-cmsc23300/cmsc23300-2012-winter/CMSC23300_SPR11_project1.pdf
 
 * *Project 2: STCP*
-** "STCP Specification":STCP---Implementing-a-Reliable-Transport-Layer
-** "Part 1":Project-2a: Implementing STCP over a reliable network layer (50 points)
-** "Part 2":Project-2b: Implementing STCP over an unreliable network layer (50 points)
+** "STCP Specification":wiki/STCP---Implementing-a-Reliable-Transport-Layer
+** "Part 1":wiki/Project-2a: Implementing STCP over a reliable network layer (50 points)
+** "Part 2":wiki/Project-2b: Implementing STCP over an unreliable network layer (50 points)
 ** "FAQ":http://yuba.stanford.edu/vns/assignments/stcp/faq/
 
 * *Project 3: IP Router*
