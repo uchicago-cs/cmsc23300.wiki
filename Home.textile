@@ -1,13 +1,16 @@
 h2. Projects
 
-* *Project 1*.
+* *Project 1: IRC Server*
 ** "Project specification":https://github.com/downloads/uchicago-cmsc23300/cmsc23300-2012-winter/CMSC23300_SPR11_project1.pdf
 
-* *Project 2*.
+* *Project 2: STCP*
 ** "STCP Specification":Project2stcp
 ** "Part 1":Project2a: Implementing STCP over a reliable network layer (50 points)
 ** "Part 2":Project2b: Implementing STCP over an unreliable network layer (50 points)
 ** "FAQ":http://yuba.stanford.edu/vns/assignments/stcp/faq/
+
+* *Project 3: IP Router*
+** "Project specification":http://yuba.stanford.edu/vns/assignments/simple-router/
 
 h2. Graduate Project
 
