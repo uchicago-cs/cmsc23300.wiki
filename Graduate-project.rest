@@ -1,3 +1,6 @@
+Graduate Project
+****************
+
 The graduate project will involve the preparation of a small research paper throughout the quarter. The scope of this research paper will be modest: you are not expected to make a novel contribution to the state of the art. Instead, we will give you a set of hypotheses (within the realm of Computer Networks), or will assist you in coming up with some of your own, and you will have to gather data and perform a series of experiments to empirically test those hypothesis.
 
 The project is fairly open ended: you are allowed to use any programming language, tools, etc. you want. However, this also means that you will have to design the experiments yourself (as opposed to the undergraduate projects, for which we provide a lot more scaffolding). We will not be grading your code (although you must be prepared to show it upon demand), and your grade on the graduate project will depend mostly on the final paper that you submit.
