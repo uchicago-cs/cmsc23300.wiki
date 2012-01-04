@@ -8,7 +8,7 @@ The project is fairly open ended: you are allowed to use any programming languag
 The graduate project is divided into several phases that mimic the preparation of a research paper, and that will allow you to practice skills necessary in such a process, such as participating in a peer review, revising a paper based on comments from a reviewer, etc.
 
 Graduate Project Schedule
--------------------------
+=========================
 
 Weeks 1-2: Select a project
 ---------------------------
@@ -42,5 +42,5 @@ Weeks 10: Poster session
 All students will prepare a poster summarizing their paper, and we will hold a poster session in Ryerson 255. The instructor, TAs, and invited faculty members will walk around the room quizzing the students about their paper, and assigning a score based on the poster and the students' responses to questions.
 
 Grading
--------
+=======
 The final grade of this project will be determined by your first draft (60%), your revised draft (30%), and the poster session (10%). For the "revised draft" portion, shephers will receive the same grade as the papers they are shepherding.
