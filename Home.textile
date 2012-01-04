@@ -15,7 +15,8 @@ h2. Projects
 
 h2. Graduate Project
 
-Coming soon
+* "Graduate Project description":Graduate-project
+* "Graduate Project options":Graduate-Project-Options
 
 h2. Examples
 
