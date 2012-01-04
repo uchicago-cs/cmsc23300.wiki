@@ -1,9 +1,9 @@
 Graduate Project
 ****************
 
-The graduate project will involve the preparation of a small research paper throughout the quarter. The scope of this research paper will be modest: you are not expected to make a novel contribution to the state of the art. Instead, we will give you a set of hypotheses (within the realm of Computer Networks), or will assist you in coming up with some of your own, and you will have to gather data and perform a series of experiments to empirically test those hypothesis.
+The graduate project will involve the preparation of a small research paper throughout the quarter. The scope of this research paper will be modest: you are not expected to make a novel contribution to the state of the art. Instead, we will give you a set of hypotheses (within the realm of Computer Networks), or will assist you in coming up with some of your own, and you will have to gather data and perform a series of experiments to empirically test those hypotheses.
 
-The project is fairly open ended: you are allowed to use any programming language, tools, etc. you want. However, this also means that you will have to design the experiments yourself (as opposed to the undergraduate projects, for which we provide a lot more scaffolding). We will not be grading your code (although you must be prepared to show it upon demand), and your grade on the graduate project will depend mostly on the final paper that you submit.
+The project is fairly open ended: you are allowed to use any programming language, tools, etc. you want. However, this also means that you will have to design the experiments yourself (as opposed to the undergraduate projects, for which we provide a lot more scaffolding). We will not be grading your code (although you must be prepared to show it upon demand), and your grade on the graduate project will depend mostly on the final paper that you submit (and the experimental results presented therein).
 
 The graduate project is divided into several phases that mimic the preparation of a research paper, and that will allow you to practice skills necessary in such a process, such as participating in a peer review, revising a paper based on comments from a reviewer, etc.
 
@@ -43,4 +43,4 @@ All students will prepare a poster summarizing their paper, and we will hold a p
 
 Grading
 =======
-The final grade of this project will be determined by your first draft (60%), your revised draft (30%), and the poster session (10%). For the "revised draft" portion, shephers will receive the same grade as the papers they are shepherding.
+The final grade of this project will be determined by your first draft (60%), your revised draft (30%), and the poster session (10%). For the "revised draft" portion, shepherds will receive the same grade as the papers they are shepherding.
