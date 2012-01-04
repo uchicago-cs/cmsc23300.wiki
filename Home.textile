@@ -15,8 +15,8 @@ h2. Projects
 
 h2. Graduate Project
 
-* "Graduate Project description":Graduate-project
-* "Graduate Project options":Graduate-Project-Options
+* "Graduate Project description":wiki/Graduate-project
+* "Graduate Project options":wiki/Graduate-Project-Options
 
 h2. Examples
 
