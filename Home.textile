@@ -18,6 +18,7 @@ h2. Graduate Project
 
 * "Graduate Project description":wiki/Graduate-project
 * "Graduate Project options":wiki/Graduate-Project-Options
+* "Graduate Project submission instructions":wiki/Graduate-Project-Submission-Instructions
 
 h2. Examples
 
