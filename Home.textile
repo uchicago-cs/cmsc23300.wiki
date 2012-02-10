@@ -9,7 +9,7 @@ h2. Projects
 ** "STCP Specification":wiki/STCP---Implementing-a-Reliable-Transport-Layer
 ** "Part 1":wiki/Project-2a: Implementing STCP over a reliable network layer (50 points)
 ** "Part 2":wiki/Project-2b: Implementing STCP over an unreliable network layer (50 points)
-** "FAQ":http://yuba.stanford.edu/vns/assignments/stcp/faq/
+** "FAQ":http://www.classes.cs.uchicago.edu/archive/2012/winter/23300-1/stcp-faq.html
 
 * *Project 3: IP Router*
 ** "Project specification":http://yuba.stanford.edu/vns/assignments/simple-router/
