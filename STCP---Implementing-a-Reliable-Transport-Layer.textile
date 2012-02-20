@@ -49,7 +49,7 @@ STCP is a full duplex, connection oriented transport layer that guarantees in-or
 
 STCP treats application data as a stream. This means that no artificial boundaries are imposed on the data by the transport layer. If a host calls mywrite() twice with 256 bytes each time, and then the peer calls myread() with a buffer of 512 bytes, it will receive all 512 bytes of available data, not just the first 256 bytes. It is STCP’s job to break up the data into packets and reassemble the data on the other side.
 
-STCP labels one side of a connection active and the other end passive. Typically, the client is the active end of the connection and server the passive end. But this is just an artificial labelling; the same process can be active on one connection and passive on another (e.g., the exchange server in Project 1 that “actively” opens a connection to the NBBO monitor and “passively” listens for buyer/seller connections).
+STCP labels one side of a connection active and the other end passive. Typically, the client is the active end of the connection and server the passive end. But this is just an artificial labelling; the same process can be active on one connection and passive on another.
 
 The networking terms we use in the protocol specification have precise meanings in terms of STCP. Please refer to the glossary below.
 
