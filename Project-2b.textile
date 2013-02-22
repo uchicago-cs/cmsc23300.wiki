@@ -1,1 +1,0 @@
-In this part, you need to add to your code in the previous part such that the client and server work even in unreliable modes. Thus you will need to worry about go-back-N, retransmissions and timeouts.
