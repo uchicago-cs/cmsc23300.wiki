@@ -1,15 +1,12 @@
 h2. Projects
 
 * *Project 1: IRC Server*
-** "Project specification":https://github.com/downloads/uchicago-cmsc23300/cmsc23300-2012-winter/CMSC23300_WIN12_project1.pdf [PDF]
+** "Project specification":https://github.com/downloads/uchicago-cmsc23300/cmsc23300-2012-winter/CMSC23300_WIN12_project1.pdf from 2012 [PDF]
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cmsc23300/chirc
 ** "Submitting Project 1":wiki/Submitting-Project-1
 
-* *Project 2: STCP*
-** "STCP Specification":wiki/STCP---Implementing-a-Reliable-Transport-Layer
-** "Part 1":wiki/Project-2a: Implementing STCP over a reliable network layer (50 points)
-** "Part 2":wiki/Project-2b: Implementing STCP over an unreliable network layer (50 points)
-** "FAQ":http://www.classes.cs.uchicago.edu/archive/2012/winter/23300-1/stcp-faq.html
+* *Project 2: chiTCP*
+Coming Soon
 
 * *Project 3: IP Router*
 ** "Project specification":http://yuba.stanford.edu/vns/assignments/simple-router/
