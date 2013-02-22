@@ -1,8 +1,8 @@
 h2. Projects
 
 * *Project 1: IRC Server*
-** "Project specification":https://github.com/downloads/uchicago-cmsc23300/cmsc23300-2012-winter/CMSC23300_WIN12_project1.pdf from 2012 [PDF]
-   Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cmsc23300/chirc
+** "Project specification":www.classes.cs.uchicago.edu/archive/2013/spring/23300-1/chirc_project_specification.pdf [PDF]
+   Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 ** "Submitting Project 1":wiki/Submitting-Project-1
 
 * *Project 2: chiTCP*
