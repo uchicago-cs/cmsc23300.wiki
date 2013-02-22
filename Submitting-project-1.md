@@ -22,4 +22,4 @@ To submit Project 1, you must complete the following steps before the deadline (
 
     Note: If you see a large warning starting with `You are in 'detached HEAD' state.` while running the `grade-single.sh` script, you can ignore this warning.
 
-4. Fill out the following form to notify us that your code is tagged and ready to be graded: https://docs.google.com/spreadsheet/viewform?formkey=dFA1QkZtaHhLRVM5U3dNM0haNzFtZkE6MQ
+4. Fill out the following form to notify us that your code is tagged and ready to be graded: https://docs.google.com/spreadsheet/viewform?formkey=dEFXcllTS1ZrM05RWHdNMklvbVpMdGc6MA#gid=0
