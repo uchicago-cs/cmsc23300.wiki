@@ -14,7 +14,7 @@ To submit Project 1, you must complete the following steps before the deadline (
 
         git push --tags origin master
 
-3. Use the [grade-single.sh](https://raw.github.com/uchicago-cmsc23300/cmsc23300-2012-winter/master/scripts/grade-single.sh) script to verify that your code was correctly tagged and pushed. In an empty directory, run the following:
+3. Use the [grade-single.sh](https://raw.github.com/uchicago-cs/cmsc23300/master/scripts/grade-single.sh) script to verify that your code was correctly tagged and pushed. In an empty directory, run the following:
 
         ./grade-single.sh GROUP_NAME p1a 
 
