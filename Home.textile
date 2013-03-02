@@ -1,11 +1,11 @@
 h2. Projects
 
-* *Project 1: IRC Server*
+* *Project 1: χIRC*
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2013/spring/23300-1/chirc_project_specification.pdf [PDF]
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 ** "Submitting Project 1":wiki/Submitting-Project-1
 
-* *Project 2: chiTCP*
+* *Project 2: χTCP*
 Coming Soon
 
 * *Project 3: IP Router*
