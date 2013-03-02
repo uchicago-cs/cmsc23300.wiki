@@ -15,17 +15,34 @@ It is well known that Ryerson Hall has a wireless network. Consider the followin
 * The building has multiple wireless access points.
 * There is a correlation between the quality of the wireless network and the distance to a given access point.
 * There is a correlation between the quality of the wireless network, and the time of day.
+* The "uchicago" and "uchicago-secure" networks do not exhibit the same performance.
 
 These may seem like intuitively obvious claims, but I won't believe them until you show me some proof. Design and implement experiments that empirically support the above claims.
 
-Although you must write the paper *individually*, you may collaborate on the *data collection* portion of the experiments. You may work together on gathering *raw data* about wireless network quality around Ryerson, but you must work on your own on analyzing that data and extracting conclusions about that data. Note that this does not preclude individual students from doing additional data gathering on their own.
+Although you must write the paper *individually*, you may collaborate on the *data collection* portion of the experiments. You may all work together on gathering *raw data* about wireless network quality around Ryerson, but you must work on your own on analyzing that data and extracting conclusions about that data. Note that this does not preclude individual students from doing additional data gathering on their own.
 
 Schedule
 ========
 
-Weeks 1-5: Prepare and submit first draft of your paper
+Weeks 1-2: Design the data gathering strategy for your paper
+------------------------------------------------------------
+By the end of 2nd Week, you must prepare a short document explaining your data collection strategy. Remember that you may all work together on gathering the raw data. As such, you are also welcome to collaborate on designing the data gathering strategy.
+
+The document must describe, at least, the following:
+
+* Each type of data you will be collecting (e.g., network latencies, bandwidth measurements, etc.)
+* The exact mechanism that will be used to gather each type of data.
+* The exact hardware that will be used to gather each type of data.
+* The conditions under which the data will be gathered (e.g., "We will measure network latency with the wireless interface in configurations A, B, and C; and in locations X, Y, and Z")
+* For data that will be gathered repeatedly over a period of time, you must specify the period of time and the intervals at which the data will be gathered.
+
+This data gathering strategy will not receive a grade, and is simply meant as a checkpoint to make sure you collect data that will be useful once you start writing your paper. However, if no data gathering strategy is presented to the instructor by the end of 2nd Week, all graduate students in the class will receive a 15% penalty on their graduate project.
+
+Weeks 3-5: Prepare and submit first draft of your paper
 -------------------------------------------------------
-The first draft of your paper is due on May 3rd. We will conduct an optional session sometime during 2nd or 3rd week to give you some useful pointers on how to design and carry out experiments.
+After the data gathering strategy has been submitted, we will hold an optional session during 3rd week (exact date/time TBD) to provide feedback on the data gathering strategy, and to give you some useful pointers on how to write a paper that revolves around empirically obtained data.
+
+You must use these three weeks to gather the data, and to prepare the first draft of your paper (due May 3rd).
 
 Weeks 6-7: Peer review
 ----------------------
