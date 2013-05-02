@@ -33,10 +33,11 @@ h2. Getting Started
 
 The STCP code is located in the following repository: https://github.com/uchicago-cs/stcp
 
-You will simply create a copy of it in your repository, under the "stcp" directory:
+You will simply create a copy of it in the root of your repository, under the "stcp" directory:
 
 <pre>
 git clone git://github.com/uchicago-cs/stcp.git
+rm -rf stcp/.git
 git add stcp
 git commit -m "Adding STCP code"
 git push
