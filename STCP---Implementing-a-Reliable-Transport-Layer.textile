@@ -31,10 +31,15 @@ The application layers that we give you are the dummy client and dummy server. T
 
 h2. Getting Started
 
-Import the STCP code into your repository:
+The STCP code is located in the following repository: https://github.com/uchicago-cs/stcp
+
+You will simply create a copy of it in your repository, under the "stcp" directory:
 
 <pre>
-git clone -o upstream git://github.com/uchicago-cmsc23300/stcp.git
+git clone git://github.com/uchicago-cs/stcp.git
+git add stcp
+git commit -m "Adding STCP code"
+git push
 </pre>
 
 A Makefile is included with the skeleton code. You should be able to build the code on any CS machine.
