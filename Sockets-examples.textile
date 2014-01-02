@@ -1,3 +1,5 @@
+Note that this is just the verbatim code included in the slides. The full examples can be found in the repository: "https://github.com/uchicago-cs/cmsc23300/tree/master/examples":https://github.com/uchicago-cs/cmsc23300/tree/master/examples
+
 h2. Data Structures
 
 bc.. struct sockaddr {
