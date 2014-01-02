@@ -1,6 +1,6 @@
 h2. Projects
 
-* *Project submission*
+* *Submitting your projects*
 ** "Using Git and GitHub":Using-Git-and-GitHub
 
 * *Project 1: χIRC*
