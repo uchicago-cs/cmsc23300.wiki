@@ -15,7 +15,7 @@ It is well known that Ryerson Hall has a wireless network. Consider the followin
 #. The building has multiple wireless access points.
 #. There is a correlation between the quality of the wireless network and the distance to a given access point.
 #. The "uchicago-secure" and "eduroam" networks do not exhibit the same performance.
-#. A device connected to the wireless network can be subjected to a bandwidth cap, and this cap is activated by specific (but currently unknown) triggers
+#. A device connected to the wireless network can be subjected to a bandwidth cap, and this cap is activated when specific (but currently unknown) conditions are met.
 
 Claims 1 and 2 may seem like intuitively obvious claims, but I won't believe them until you show me some proof. There is anecdotal evidence to support claims 3 and 4, but no self-respecting scientist would base a paper on such shoddy evidence.
 
