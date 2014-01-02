@@ -5,11 +5,8 @@ h2. Projects
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 ** "Submitting Project 1":wiki/Submitting-Project-1
 
-* *Project 2: STCP*
-** "STCP Specification":wiki/STCP---Implementing-a-Reliable-Transport-Layer
-** "Part 1":wiki/Project-2a: Implementing STCP over a reliable network layer (50 points)
-** "Part 2":wiki/Project-2b: Implementing STCP over an unreliable network layer (50 points)
-** "FAQ":http://www.classes.cs.uchicago.edu/archive/2012/winter/23300-1/stcp-faq.html
+* *Project 2: χTCP*
+** Coming soon
 
 * *Project 3: IP Router*
 ** "Project specification":https://github.com/mininet/mininet/wiki/Simple-Router
