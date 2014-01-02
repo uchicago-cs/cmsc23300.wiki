@@ -1,7 +1,7 @@
 h2. Projects
 
 * *Submitting your projects*
-** "Using Git and GitHub":Using-Git-and-GitHub
+** "Using Git and GitHub":Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
 
 * *Project 1: χIRC*
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2013/spring/23300-1/chirc_project_specification.pdf [PDF]
