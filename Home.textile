@@ -1,7 +1,7 @@
 h2. Projects
 
 * *Submitting your projects*
-** "Using Git and GitHub":Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
+** "Using Git and GitHub":wiki/Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
 
 * *Project 1: χIRC*
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2013/spring/23300-1/chirc_project_specification.pdf [PDF]
@@ -15,8 +15,8 @@ h2. Projects
 
 h2. Graduate Project
 
-* "Graduate Project description":Graduate-project
-* "Graduate Project submission instructions":Graduate-Project-Submission-Instructions
+* "Graduate Project description":wiki/Graduate-project
+* "Graduate Project submission instructions":wiki/Graduate-Project-Submission-Instructions
 
 h2. Examples
 
