@@ -6,7 +6,7 @@ More specifically, you will have to do the following:
 2. Save your paper as a PDF.
 3. Submit the PDF through the following site:
     
-    > http://www.easychair.org/conferences/?conf=cs3332013
+    > https://www.easychair.org/conferences/?conf=cs3332014
     
     Note that you will have to create an EasyChair account if you don't already have one.
     
