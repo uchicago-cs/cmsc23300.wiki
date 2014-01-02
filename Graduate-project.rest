@@ -12,12 +12,14 @@ Your Research Project: Ryerson's Wireless Network
 
 It is well known that Ryerson Hall has a wireless network. Consider the following claims about this network:
 
-* The building has multiple wireless access points.
-* There is a correlation between the quality of the wireless network and the distance to a given access point.
-* There is a correlation between the quality of the wireless network, and the time of day.
-* The "uchicago" and "uchicago-secure" networks do not exhibit the same performance.
+#. The building has multiple wireless access points.
+#. There is a correlation between the quality of the wireless network and the distance to a given access point.
+#. The "uchicago-secure" and "eduroam" networks do not exhibit the same performance.
+#. A device connected to the wireless network can be subjected to a bandwidth cap, although the triggers for this cap are unknown.
 
-These may seem like intuitively obvious claims, but I won't believe them until you show me some proof. Design and implement experiments that empirically support the above claims.
+Claims 1 and 2 may seem like intuitively obvious claims, but I won't believe them until you show me some proof. There is anecdotal evidence to support claims 3 and 4, but no self-respecting scientist would base a paper on such shoddy evidence.
+
+During the graduate project, you must design and implement experiments to empirically support the above claims.
 
 Although you must write the paper *individually*, you may collaborate on the *data collection* portion of the experiments. You may all work together on gathering *raw data* about wireless network quality around Ryerson, but you must work on your own on analyzing that data and extracting conclusions about that data. Note that this does not preclude individual students from doing additional data gathering on their own.
 
@@ -31,8 +33,8 @@ By the end of 2nd Week, you must prepare a short document explaining your data c
 The document must describe, at least, the following:
 
 * Each type of data you will be collecting (e.g., network latencies, bandwidth measurements, etc.)
-* The exact mechanism that will be used to gather each type of data.
-* The exact hardware that will be used to gather each type of data.
+* The *exact* mechanism that will be used to gather each type of data.
+* The *exact* hardware that will be used to gather each type of data.
 * The conditions under which the data will be gathered (e.g., "We will measure network latency with the wireless interface in configurations A, B, and C; and in locations X, Y, and Z")
 * For data that will be gathered repeatedly over a period of time, you must specify the period of time and the intervals at which the data will be gathered.
 
@@ -42,7 +44,7 @@ Weeks 3-5: Prepare and submit first draft of your paper
 -------------------------------------------------------
 After the data gathering strategy has been submitted, we will hold an optional session during 3rd week (exact date/time TBD) to provide feedback on the data gathering strategy, and to give you some useful pointers on how to write a paper that revolves around empirically obtained data.
 
-You must use these three weeks to gather the data, and to prepare the first draft of your paper (due May 3rd).
+You must use these three weeks to gather the data, and to prepare the first draft of your paper (due February 7th).
 
 Weeks 6-7: Peer review
 ----------------------
@@ -58,9 +60,7 @@ We will not be rejecting any papers, so student papers will either be "Accepted"
 
 Weeks 8-10: Paper revisions
 ---------------------------
-Students who have been "Accepted with Shepherd" revise their papers with help from their shepherds. By default, this phase will also be done in a double-blind fashion: authors will not know who their shepherd is, and shepherds will not know the identity of the author/s of the paper they are shepherding (we will provide a double-blind interface for both parties to communicate with each other). However, if both parties agree to it, you have the option to ask the instructor to reveal the identity of your shepherd (which is actually how shepherding is done in real conferences). This will allow you to work more interactively with him/her, including in-person meetings.
-
-The reason why we cannot, by default, disclose the identity of your shepherd (or the identity of who you are shepherding) is because this would be a partial disclosure of your in-class performance to a person who is not an instructor (which is not allowed by various privacy laws). To reveal who your shepherd is, we need the explicit consent of both parties. We encourage you to do so (and to get over the awkwardness of disclosing that your paper is better/worse than that of the student you're paired with) as it will allow you to have a much richer and productive interaction with your shepherd.
+Students who have been "Accepted with Shepherd" revise their papers with help from their shepherds. If you are uncomfortable working with a classmate as your "shepherd", you may request to have the shepherding process happen in a double-blind fashion. However, this will considerably limit the amount and quality of feedback you will be able to get from your shepherd, as it precludes any in-person meetings to discuss your paper.
 
 Weeks 10: Poster session
 ------------------------
