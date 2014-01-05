@@ -4,4 +4,4 @@ Once you have formed a pair, make sure you each have a GitHub account (https://g
 
 https://docs.google.com/forms/d/13pmH431hkEvwdcMI0PkugWN61L2YZOCJrQJA57524fc/viewform
 
-You will receive an e-mail confirmation once your repository has been created. Once you get that e-mail, you should follow the instructions describe in [Uploading the initial code to your repository](Uploading-the-initial-code-to-your-repository). 
+You will receive an e-mail confirmation once your repository has been created. Once you get that e-mail, _do not initialize or upload anything to your repository_. You should follow the instructions described in [Uploading the initial code to your repository](Uploading-the-initial-code-to-your-repository). 
