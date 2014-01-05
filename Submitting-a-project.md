@@ -76,3 +76,18 @@ When making a submission, please take the following into account:
 
 * You do `not` need to ask permission to use an extension, and you do `not` need to notify the instructor via e-mail that you are taking an extension. Just specifying it when you run `chisubmit team-project-submit` is enough. If you use more than the number of extensions allowed throughout the quarter, we will notify you.
 * If you make a submission, and realize you want to change something in your submission, all you have to do is make the changes, commit them, and run `chisubmit team-project-submit` again to specify the new commit (assuming that the new commit is still before the deadline).
+
+## Other useful chisubmit commands
+
+### project-deadline-show
+
+You can use the `project-deadline-show` command to check a project's deadline. This command will also tell you how much time is left until the deadline or, if the deadline has passed, how many extensions you would need to request. For example:
+
+    $ chisubmit project-deadline-show p1a
+    Project 1a
+    
+          Now: 2014-01-05 16:34:10-06:00
+     Deadline: 2014-01-14 20:00:00-06:00
+    
+    The deadline has not yet passed
+    You have 9 days, 3 hours, 36 minutes, 53 seconds left
