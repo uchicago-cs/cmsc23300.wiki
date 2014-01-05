@@ -22,6 +22,30 @@ To initialize your repository for project 1, run the following commands from ins
     git read-tree --prefix=chirc/ -u chirc_branch
     git commit -m "Importing chirc"
 
+At this point, you have only committed the code to your local repository. To push it to your GitHub repository, run the following:
+
+    git push -u origin master
+
+If you want to create other copies of the repository (e.g., if you are the team member who did _not_ run the above commands) just run the following _after_ the repository has been initialized:
+
+    git clone git@github.com:uchicago-cs/$REPO_NAME.git
+
+If we make any changes to the upstream repository, and you want to merge them into your repository, you need to run the following commands. Note that this will only work from the directory where you ran the original initialization commands:
+
+    git checkout chirc_branch
+    git pull
+    git checkout master
+    git merge --squash -s subtree --no-commit chirc_branch
+
+Note that the last command will print this:
+
+    Squash commit -- not updating HEAD
+    Automatic merge went well; stopped before committing as requested
+
+This is the expected output. Finally, commit your changes:
+
+    git commit -m "Merging from upstream chirc"
+
 ## Project 2
 
 Coming soon.
