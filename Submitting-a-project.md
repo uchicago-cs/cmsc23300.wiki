@@ -71,3 +71,8 @@ You will be given an opportunity to verify the details of the submission before 
     Are you sure you want to continue? (y/n):
 
 As noted in this message, `chisubmit` will validate that the number of extensions you're requesting is acceptable based on the submission time and the deadline, but doesn't keep track of how many extensions you've used in total. If the number of extensions you requested is incorrect, or if there are any other problems with your submission, `chisubmit` will alert you about this before you proceed, and will give you a chance to cancel the submission.
+
+When making a submission, please take the following into account:
+
+* You do `not` need to ask permission to use an extension, and you do `not` need to notify the instructor via e-mail that you are taking an extension. Just specifying it when you run `chisubmit team-project-submit` is enough. If you use more than the number of extensions allowed throughout the quarter, we will notify you.
+* If you make a submission, and realize you want to change something in your submission, all you have to do is make the changes, commit them, and run `chisubmit team-project-submit` again to specify the new commit (assuming that the new commit is still before the deadline).
