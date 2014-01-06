@@ -7,7 +7,7 @@ In this page we provide the exact commands you need to run to set up your reposi
 * If you are new to Git, make sure you've read the [Using Git and GitHub](Using-Git-and-GitHub) page.
 * Make sure you have added your SSH public key to your GitHub account (otherwise, you will only have read-only access to GitHub). You can do this in this page: https://github.com/settings/ssh. If you do not know what an SSH key is, or do not know how to generate one, read https://help.github.com/articles/generating-ssh-keys.
 * Once your repository is created, you will get an e-mail telling you what your repository name is (it will be something in the form of "cmsc23300-2014-foobar"). Make a note of this name, as you'll need it to set up your repository.
-* Only one of the team members needs to initialize the repository. In other words, do _not_ follow these instructions more than once. Once one of you has initialized the repository, the other team member will be able to simply create a local copy of the (initialized) GitHub repository that you are both sharin.
+* Only one of the team members needs to initialize the repository. In other words, do _not_ follow these instructions more than once. Once one of you has initialized the repository, the other team member will be able to simply create a local copy of the (initialized) GitHub repository that you are both sharing.
 * The first thing you need to do is create an empty local repository. In an empty directory, run the following:
 
     git init
