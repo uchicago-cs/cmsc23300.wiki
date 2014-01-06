@@ -10,7 +10,7 @@ In this page we provide the exact commands you need to run to set up your reposi
 * Only one of the team members needs to initialize the repository. In other words, do _not_ follow these instructions more than once. Once one of you has initialized the repository, the other team member will be able to simply create a local copy of the (initialized) GitHub repository that you are both sharing.
 * The first thing you need to do is create an empty local repository. In an empty directory, run the following:
 
-    git init
+        git init
 
 ## Project 1
 
