@@ -76,6 +76,8 @@ Everyone in the class will need a GitHub account. If you already have one, you c
 
 Go to https://github.com/ and follow the instructions on how to create an account. This is straightforward. Remember to use the same e-mail as you specified earlier.
 
+Once you have created an account, make sure you add your SSH public key to your account (otherwise, you will only have read-only access to GitHub). You can do this in this page: https://github.com/settings/ssh. If you do not know what an SSH key is, or do not know how to generate one, read https://help.github.com/articles/generating-ssh-keys.
+
 Create a repository
 ~~~~~~~~~~~~~~~~~~~
 In this course, your GitHub repository will be created for you (you will receive your repository information via e-mail once your group has signed up). However, if you're new to Git and GitHub, you should try creating a repository under your personal account so you can experiment and tinker around without fear of messing up your CMSC 23300 repository.
