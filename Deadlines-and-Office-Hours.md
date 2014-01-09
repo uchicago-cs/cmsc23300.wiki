@@ -1,3 +1,6 @@
+All office hours are held in the [http://csil.cs.uchicago.edu/](Computer Science Instructional Laboratory).
+
+The TA holding office hours will be [Zhihao Lou](http://people.cs.uchicago.edu/~zhlou/).
 
 ***
 ### Week 2
