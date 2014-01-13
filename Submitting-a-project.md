@@ -22,7 +22,7 @@ This command will ask you for your GitHub username and password, and will genera
 
 You should now be able to verify that your repository is correctly set up like this:
 
-    chisubmit team-gh-repo-check team1
+    chisubmit team-gh-repo-check $CHISUBMIT_TEAM
 
 ## Submitting your project with chisubmit
 
