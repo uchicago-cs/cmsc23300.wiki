@@ -13,7 +13,7 @@ This page includes some basic instructions for graders on how to use `chisubmit`
         MYTEAMS=$(chisubmit admin-list-grader-assignments p1a --grader $CNETID)
         
         # Sync grading repositories
-        for $TEAM in $MYTEAMS; 
+        for TEAM in $MYTEAMS; 
         do 
             echo "Downloading $TEAM" 
             chisubmit gradingrepo-sync $TEAM 
