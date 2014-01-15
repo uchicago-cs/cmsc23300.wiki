@@ -47,11 +47,15 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
 6. In the root of each repository, there will be a rubric file. Fill it out with the final points.
 
-7. Once you're done, `git add` the files you have modified, and commit like this:
+7. Validate the rubric with the following command:
+
+        chisubmit gradingrepo-validate-rubric <team-name> $PROJECT
+
+8. Once you're done, `git add` the files you have modified, and commit like this:
 
         git commit -m "Graded" --author "CS233 Grader <do-not-email@cs.uchicago.edu>"
 
-8. Once you're done with all the teams assigned to you, push them to the staging server:
+9. Once you're done with all the teams assigned to you, push them to the staging server:
 
         for $TEAM in $MYTEAMS; 
         do 
