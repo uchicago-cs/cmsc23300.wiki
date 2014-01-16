@@ -57,7 +57,7 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
 9. Once you're done with all the teams assigned to you, push them to the staging server:
 
-        for $TEAM in $MYTEAMS; 
+        for TEAM in $MYTEAMS; 
         do 
             echo "Pushing grading branch for $TEAM" 
             chisubmit gradingrepo-push-grading-branch --staging $TEAM $PROJECT
