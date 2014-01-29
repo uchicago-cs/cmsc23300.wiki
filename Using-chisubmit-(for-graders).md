@@ -10,18 +10,10 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
         CNETID=your-cnet-id
         PROJECT=project-id # p1a, p1b, etc.
-        MYTEAMS=$(chisubmit admin-list-grader-assignments p1a --grader $CNETID)
         
-        # Sync grading repositories
-        for TEAM in $MYTEAMS; 
-        do 
-            echo "Downloading $TEAM" 
-            chisubmit gradingrepo-sync $TEAM 
-            echo "Pulling grading branch from staging server"
-            chisubmit gradingrepo-pull-grading-branch --checkout --staging $TEAM $PROJECT
-        done
+        chisubmit grader-create-grading-repos $CNETID $PROJECT
 
-4. The repositories will now be in `~/.chisubmit/repositories/cmsc23300-2014`
+4. The repositories will now be in `~/.chisubmit/repositories/cmsc23300-2014/project-id/`
 
 5. Add comments directly on the code. Use the following format:
 
@@ -49,16 +41,14 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
 7. Validate the rubric with the following command:
 
-        chisubmit gradingrepo-validate-rubric <team-name> $PROJECT
+        chisubmit grader-validate-rubric <team-name> $PROJECT
 
 8. Once you're done, `git add` the files you have modified, and commit like this:
 
-        git commit -m "Graded" --author "CS233 Grader <do-not-email@cs.uchicago.edu>"
+        git commit -m "Graded" 
+
+chisubmit will already set up the repository so a generic author appears on the commit.
 
 9. Once you're done with all the teams assigned to you, push them to the staging server:
 
-        for TEAM in $MYTEAMS; 
-        do 
-            echo "Pushing grading branch for $TEAM" 
-            chisubmit gradingrepo-push-grading-branch --staging $TEAM $PROJECT
-        done
+        chisubmit grader-push-grading-branches $CNETID $PROJECT
