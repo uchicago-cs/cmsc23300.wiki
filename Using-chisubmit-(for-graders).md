@@ -47,7 +47,7 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
         git commit -m "Graded" 
 
-chisubmit will already set up the repository so a generic author appears on the commit.
+  chisubmit will already set up the repository so a generic author appears on the commit.
 
 9. Once you're done with all the teams assigned to you, push them to the staging server:
 
