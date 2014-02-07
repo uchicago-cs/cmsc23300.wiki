@@ -65,10 +65,10 @@ Office Hours TBD
 ***
 ### Week 9
 
-* Thursday, March 6
-  * 4pm - 5:30pm, Office Hours @ CSIL 4
-* Friday, March 7
-  * 1pm - 3pm: Office Hours @ CSIL 4
+* Monday, March 3
+  * 4pm - 5:30pm, Office Hours @ CSIL 3
+* Tuesday, March 4
+  * 6pm - 7:30pm: Office Hours @ CSIL 4
 
 ***
 ### Week 10
