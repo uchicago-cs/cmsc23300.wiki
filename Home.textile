@@ -13,7 +13,8 @@ h2. Projects
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 
 * *Project 2: χTCP*
-** Coming soon
+** "Project specification":http://www.classes.cs.uchicago.edu/archive/2014/winter/23300-1/chitcp_project_specification.pdf [PDF]
+   Note: Latest version of specification is available in the "chitcp repository":https://github.com/uchicago-cs/chitcp
 
 * *Project 3: IP Router*
 ** "Project specification":https://github.com/mininet/mininet/wiki/Simple-Router
