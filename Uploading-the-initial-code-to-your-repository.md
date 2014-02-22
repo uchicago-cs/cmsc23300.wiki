@@ -57,4 +57,11 @@ And the following command to pull any updates from upstream:
 
 ## Project 3
 
-Coming soon. 
+The process is the same as the one described for Project 1, except with the following commands to add the initial code:
+
+    git remote add -f simple-router-upstream git@github.com:uchicago-cs/simple-router.git
+    git subtree add --prefix simple-router simple-router-upstream master --squash
+
+And the following command to pull any updates from upstream:
+
+    git subtree pull --prefix simple-router simple-router-upstream master --squash
