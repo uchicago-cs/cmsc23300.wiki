@@ -82,17 +82,17 @@ Create a repository
 ~~~~~~~~~~~~~~~~~~~
 In this course, your GitHub repository will be created for you (you will receive your repository information via e-mail once your group has signed up). However, if you're new to Git and GitHub, you should try creating a repository under your personal account so you can experiment and tinker around without fear of messing up your CMSC 23300 repository.
 
-Since we will be using GitHub for hosting, instead of running ``git init`` on a directory, we will create our Git repository through GitHub's web interface. Once logged in, you should see three icons in the top right corner, next to your username. Click on the left-most icon, which should say "Create a new repo". Pick a name for your repository and write a short description. 
+Since we will be using GitHub for hosting, instead of running ``git init`` on a directory, we will create our Git repository through GitHub's web interface. Once logged in, you should see several icons in the top right corner, next to your username. Click on the left-most icon, which should say "Create new..". If you click on it, you will have the option to select "New repository". Pick a name for your repository and write a short description. 
 
 GitHub only offers free hosting for *Public* (open-source) projects, and if you select *Private* you will see that payment options appear. Select *Public* and also tick the box *Initialize this repository with a README*.
 
-Finally, GitHub can add an appropriate ``.gitignore`` for your project if you know what programming language you will be using. The ``.gitignore`` file will tell Git to hide certain files from ``git status`` that should not be commited, such as ``.class`` files in Java or log files. If you do not know the language yet, you can leave this option as is and we can help set things up later if you want. 
+Finally, GitHub can add an appropriate ``.gitignore`` for your project if you know what programming language you will be using. The ``.gitignore`` file will tell Git to hide certain files from ``git status`` that should not be commited, such as ``.o`` files in C or log files.
 
 Once the project is created, you need to create a local clone on your computer.
 
 Cloning from GitHub
 ~~~~~~~~~~~~~~~~~~~
-On your repo's front page, you will a text field on the right column called "SSH clone URL". Select this URL and copy it to your clipboard. Now, go to an appropriate folder in your home directory where you want to put your local copy. Take into account that when we clone (check out) a repository, Git will create a folder with the repo's name for us, so there is no need to do that separately. Now, enter ``git clone`` followed by pasting from your clipboard, e.g.::
+On your repo's front page, you will see a text field on the right column called "SSH clone URL". Select this URL and copy it to your clipboard. Now, go to an appropriate folder in your home directory where you want to put your local copy. Take into account that when we clone (check out) a repository, Git will create a folder with the repo's name for us, so there is no need to do that separately. Now, enter ``git clone`` followed by pasting from your clipboard, e.g.::
 
     $ git clone git@github.com:<username>/<reponame>.git
 
@@ -106,7 +106,7 @@ The parameter ``origin`` tells us to push the change to the place from where we 
 
 .. note:: 
 
-    By default, a repo has a single *branch* and it is called ``master``. Branches are used to keep several parallel versions of your source code. You can for instance use a branch for each new feature, and then merge them into ``master`` once they are done. A more elaborate example of using branches can be seen in the blog post `A successful Git branching model <http://nvie.com/posts/a-successful-git-branching-model/>`_. Using branches in this way requires a lot more Git fluency, so you will probably just stick with one ``master`` branch for now.
+    By default, a repo has a single *branch* and it is called ``master``. Branches are used to keep several parallel versions of your source code. You can for instance use a branch for each new feature, and then merge them into ``master`` once they are done. A more elaborate example of using branches can be seen in the blog post `A successful Git branching model <http://nvie.com/posts/a-successful-git-branching-model/>`_. Using branches in this way requires a lot more Git fluency, so you will probably just stick with one ``master`` branch at first.
 
 The fact that we can work on our project and commit several times without the need to be connected to our SVN server is one of the benefits of distributed revision control. 
 
