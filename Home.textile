@@ -5,7 +5,6 @@ h2. Projects
 ** Coming soon: How to get your CMSC 23300 GitHub repository, and how to upload the project code to it.
 
 * *Project 1: χIRC*
-** "Before you get started":wiki/Project-1:-Before-you-get-started
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2014/winter/23300-1/chirc_project_specification.pdf [PDF]
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 
