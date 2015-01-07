@@ -3,7 +3,7 @@ h2. Projects
 * *General*
 ** "Using Git and GitHub":wiki/Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
 ** "Registering your team":wiki/Registering-your-team
-** Coming soon: How to get your CMSC 23300 GitHub repository, and how to upload the project code to it.
+** "Uploading the initial code to your repository":wiki/Uploading-the-initial-code-to-your-repository
 
 * *Project 1: χIRC*
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2014/winter/23300-1/chirc_project_specification.pdf [PDF]
