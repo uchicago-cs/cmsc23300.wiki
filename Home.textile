@@ -4,6 +4,7 @@ h2. Projects
 ** "Using Git and GitHub":wiki/Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
 ** "Registering your team":wiki/Registering-your-team
 ** "Uploading the initial code to your repository":wiki/Uploading-the-initial-code-to-your-repository
+** "Submitting a project":wiki/Submitting-a-project
 
 * *Project 1: χIRC*
 ** "Project specification":http://www.classes.cs.uchicago.edu/archive/2014/winter/23300-1/chirc_project_specification.pdf [PDF]
