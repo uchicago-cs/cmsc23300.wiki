@@ -22,7 +22,7 @@ Or, if you simply want to get the SHA-1 hash of the latest commit in your `maste
 
 ## Making the submission
 
-Once you've identified the commit you want to submit (we will refer to it as `$COMMIT_SHA`), you need to run the following **BEFORE THE DEADLINE**:
+Once you've identified the commit you want to submit, you need to run the following **BEFORE THE DEADLINE**:
 
     chisubmit student assignment submit <team-id> <project-id> <commit-sha>
 
