@@ -4,7 +4,6 @@ h2. Projects
 
 * *General*
 ** "Using Git and GitHub":wiki/Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
-** "Uploading the initial code to your repository":wiki/Uploading-the-initial-code-to-your-repository
 ** "Deadlines and Office Hours":wiki/Deadlines-and-Office-Hours
 
 * *Project 1: χIRC*
