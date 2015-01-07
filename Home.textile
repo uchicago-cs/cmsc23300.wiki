@@ -2,7 +2,7 @@ h2. Projects
 
 * *General*
 ** "Using Git and GitHub":wiki/Using-Git-and-GitHub: If you are unfamiliar with Git and GitHub, read this quick tutorial first.
-** "Deadlines and Office Hours":wiki/Deadlines-and-Office-Hours
+** Coming soon: How to get your CMSC 23300 GitHub repository, and how to upload the project code to it.
 
 * *Project 1: χIRC*
 ** "Before you get started":wiki/Project-1:-Before-you-get-started
