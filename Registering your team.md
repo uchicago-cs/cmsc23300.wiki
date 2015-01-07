@@ -5,7 +5,13 @@ We use a command-line tool called `chisubmit` to manage teams and their reposito
 
 When prompted for your "chisubmit username" and "chisubmit password", just use your CNetID and password.
 
-Next, let's say that you are `studentA` and your project partner is `studentB`. To register as a team, you (`studentA`) must run this command:
+Before you can register your team (and get your GitHub repository), you need to tell chisubmit what your GitHub username is. To do this, just run:
+
+    chisubmit student course set-git-username GITHUB_USERNAME
+
+Where `GITHUB_USERNAME` should be replaced by your GitHub username.
+
+Now, let's say that you are `studentA` and your project partner is `studentB`. To register as a team, you (`studentA`) must run this command:
 
     chisubmit student assignment register p1a --partner studentB
 
