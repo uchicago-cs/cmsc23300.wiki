@@ -29,6 +29,6 @@ And you can use this command to check the status of your team (and, in particula
 
 (where `TEAMNAME` should be replaced by your team name)
 
-Once you have both registered for the first project (`p1a`), a GitHub repository will be created for you. Please note that there is usually a lag of 10 minutes between completing your registration and having your repository created. Once the repository is created, it will show up under your list of repositories when you log into GitHub (the name of the repository will start with `cs233-win-15`).
+Once you have both registered for the first project (`p1a`), a GitHub repository will be created for you. Please note that there is usually a lag of 10 minutes between completing your registration and having your repository created. You will receive an "invitation e-mail" from GitHub asking you to join a group. Make sure you accept this invitation; you will not be able to access your repository until you do. If you do not receive such an e-mail, you should still be able to accept the invitation by going to https://github.com/uchicago-cs.
 
 Once your repository has been created, _do not initialize or upload anything to your repository_. You should follow the instructions described in [Uploading the initial code to your repository](Uploading-the-initial-code-to-your-repository). 
