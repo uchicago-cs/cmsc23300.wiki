@@ -18,11 +18,6 @@ h2. Projects
 * *Project 3: IP Router*
 ** "Project specification":https://github.com/uchicago-cs/simple-router/wiki
 
-h2. Graduate Project
-
-* "Graduate Project description":wiki/Graduate-project
-* "Graduate Project submission instructions":wiki/Graduate-Project-Submission-Instructions
-
 h2. Examples
 
 * "Code from sockets slides":wiki/Sockets-Examples
