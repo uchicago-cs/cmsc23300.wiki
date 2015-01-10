@@ -8,7 +8,7 @@ h2. Projects
 
 * *Project 1: χIRC*
 ** "Before you get started":wiki/Project-1%3A-Before-you-get-started
-** "Project specification":http://www.classes.cs.uchicago.edu/archive/2014/winter/23300-1/chirc_project_specification.pdf [PDF]
+** "Project specification":http://www.classes.cs.uchicago.edu/archive/2015/winter/23300-1/chirc_project_specification.pdf [PDF]
    Note: Latest version of specification is available in the "chirc repository":https://github.com/uchicago-cs/chirc
 
 * *Project 2: χTCP*
