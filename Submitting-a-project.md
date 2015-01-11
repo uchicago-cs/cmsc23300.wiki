@@ -24,12 +24,12 @@ Or, if you simply want to get the SHA-1 hash of the latest commit in your `maste
 
 Once you've identified the commit you want to submit, you need to run the following **BEFORE THE DEADLINE**:
 
-    chisubmit student assignment submit <team-id> <project-id> <commit-sha>
+    chisubmit student assignment submit <team-id> <assignment-id> <commit-sha>
 
 Where:
 
 * `<team-id>` is your team identifier (i.e., the "team name" you signed up with). This is not to be confused with your GitHub repository name, which is `cs233-win-15` followed by your team identifier.
-* `<project-id>` is the project identifier. Your instructor will tell you what identifier to use, but you can also see the list of possible project ids by running `chisubmit student assignment list`.
+* `<assignment-id>` is the project identifier. Your instructor will tell you what identifier to use, but you can also see the list of possible assignment ids by running `chisubmit student assignment list`.
 * `<commit-sha>` is the SHA-1 hash of the commit you want to submit.
 
 For example, the command could look something like this:
