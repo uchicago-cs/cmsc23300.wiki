@@ -48,6 +48,12 @@ You will be given an opportunity to verify the details of the submission before 
     
     PLEASE VERIFY THIS IS THE EXACT COMMIT YOU WANT TO SUBMIT
     
+    Your team currently has 4 extensions
+    
+    You are going to use 0 extensions on this submission.
+    
+    You will have 4 extensions left after this submission.
+
     Are you sure you want to continue? (y/n):
 
 Again, the above has to be run _before the deadline_. If you fail to do so, it doesn't matter if your code was pushed to GitHub before the deadline. For your code to be accepted for grading, you must also run the `chisubmit` submission command before the deadline. The `chisubmit` system will mercilessly stop accepting submissions once the deadline has passed.
@@ -97,6 +103,13 @@ If you make a submission, and realize you want to change something in your submi
           Author: Borja Sotomayor <borja@cs.uchicago.edu>
     
     PLEASE VERIFY THIS IS THE EXACT COMMIT YOU WANT TO SUBMIT
+    
+    Your team currently has 4 extensions
+
+    You used 0 extensions in your previous submission of this assignment.
+    and you are going to use 0 additional extensions now.
+    
+    You will have 4 extensions left after this submission.
     
     Are you sure you want to continue? (y/n):  y
 
