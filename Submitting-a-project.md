@@ -114,3 +114,75 @@ If you make a submission, and realize you want to change something in your submi
     Are you sure you want to continue? (y/n):  y
 
 Like your first submission, you can only re-submit _before the deadline_. Once the deadline passes, you cannot modify your submission.
+
+## Other useful chisubmit commands
+
+### chisubmit student assignment list
+
+Shows the list of assignments, including their deadlines:
+
+    $ chisubmit student assignment list
+    p1a	2015-01-12 20:00:00-06:00	chirc: Part 1
+    p1b	2015-01-22 20:00:00-06:00	chirc: Part 2
+    p1c	2015-02-02 20:00:00-06:00	chirc: Part 3
+    p2a	2015-02-18 20:00:00-06:00	chitcp: Part 1
+    p2b	2015-02-25 20:00:00-06:00	chitcp: Part 2
+    p3	2015-03-11 20:00:00-05:00	Simple Router
+
+### chisubmit student assignment show-deadline ASSIGNMENT_ID
+
+Provides more details about the deadline of an assignment:
+
+    $ chisubmit student assignment show-deadline p1a
+    chirc: Part 1
+    
+          Now: 2015-01-10 20:19:29-06:00
+     Deadline: 2015-01-12 20:00:00-06:00
+    
+    The deadline has not yet passed
+    You have 1 days, 23 hours, 40 minutes, 31 seconds left
+
+If the deadline has passed, it will tell you how many extensions you need:
+
+    $ chisubmit student assignment show-deadline pa0
+    Programming Assignment 0 -- TESTING
+    
+          Now: 2015-01-10 20:21:12-06:00
+     Deadline: 2015-01-10 17:00:00-06:00
+    
+    The deadline passed 0 days, 3 hours, 21 minutes, 12 seconds ago
+    If you submit your assignment now, you will need to use 1 extensions
+
+### chisubmit student team show TEAM_ID
+
+Will show you information about the team, including the number of extensions remaining, assignments you are registered for, and extensions used in previous assignments:
+
+    $ chisubmit student team show the-reticent-reallocs
+    Team name: the-reticent-reallocs
+    
+    Extensions available: 3
+    
+    STUDENTS
+    --------
+    jmalloc: Mallock, John  (CONFIRMED)
+    sprintf: Printeffe, Sarah  (CONFIRMED)
+
+    ASSIGNMENTS
+    -----------
+    ID: pa1
+    Name: Programming Assignment 1
+    Deadline: 2015-01-10 20:00:00-06:00
+    Last submitted at: 2015-01-10 20:28:39-06:00
+    Extensions used: 1
+    
+    ID: pa2
+    Name: Programming Assignment 2
+    Deadline: 2015-01-11 20:00:00-06:00
+    Last submitted at: 2015-01-10 20:28:40-06:00
+    Extensions used: 0
+    
+    ID: pa3
+    Name: Programming Assignment 3
+    Deadline: 2015-01-12 20:00:00-06:00
+    NOT SUBMITTED
+
