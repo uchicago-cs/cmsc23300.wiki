@@ -1,19 +1,36 @@
 This page includes some basic instructions for graders on how to use `chisubmit`.
 
-1. The instructor will send you a YAML file. Run the following:
+### One-time setup
 
-        chisubmit course-install --make-default cmsc23300.yaml
+1. Install the development version of chisubmit:
 
-2. Make sure you've added your SSH key to GitHub (https://github.com/settings/ssh)
+        git clone git@github.com:uchicago-cs/chisubmit.git
+        cd chisubmit
+        git checkout dev
+        sudo pip install -e .
 
-3. Download the repositories you are assigned to grade:
+   Note: The CS machines have a fairly recent version of chisubmit and you should be able to run all the commands describe in this page on the CS machines. But, if we need to push changes quickly, it's easier if you're using the "dev" version.
+
+2. Get your chisubmit credentials. When asked for you chisubmit username and password, enter your CNetID and password.
+
+        chisubmit-get-credentials --url https://chisubmit.cs.uchicago.edu/api/v0/
+
+3. Set cs233-win-15 as your default course:
+
+        chisubmit student course set-default cs233-win-15
+
+4. Log into https://git-dev.cs.uchicago.edu/ and add your SSH key to your profile.
+
+### Grading an assignment
+
+1. Download the repositories you are assigned to grade:
 
         CNETID=your-cnet-id
         PROJECT=project-id # p1a, p1b, etc.
         
-        chisubmit grader-create-grading-repos $CNETID $PROJECT
+        chisubmit grader create-local-grading-repos $CNETID $PROJECT
 
-4. The repositories will now be in `~/.chisubmit/repositories/cmsc23300-2014/project-id/`
+4. The repositories will now be in `~/.chisubmit/repositories/cs233-win-15/project-id/`
 
 5. Add comments directly on the code. Use the following format:
 
@@ -51,4 +68,4 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
 9. Once you're done with all the teams assigned to you, push them to the staging server:
 
-        chisubmit grader-push-grading-branches $CNETID $PROJECT
+        chisubmit grader push-grading-branches $CNETID $PROJECT
