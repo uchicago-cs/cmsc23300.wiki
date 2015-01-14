@@ -19,7 +19,17 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
         chisubmit student course set-default cs233-win-15
 
-4. Log into https://git-dev.cs.uchicago.edu/ and add your SSH key to your profile.
+4. Log into GitHub and add your SSH key to your profile. Fetch a GitHub API token for chisubmit to use:
+
+        chisubmit grader get-git-credentials
+
+   When asked for your "git username" and "git password", enter your GitHub username and password.
+
+5. Log into https://git-dev.cs.uchicago.edu/ and add your SSH key to your profile. Fetch a GitLab API token for chisubmit to use:
+
+        chisubmit grader get-git-credentials --staging
+
+   When asked for your "git username" and "git password", enter your CNetID
 
 ### Grading an assignment
 
