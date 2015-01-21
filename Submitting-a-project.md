@@ -113,7 +113,24 @@ If you make a submission, and realize you want to change something in your submi
     
     Are you sure you want to continue? (y/n):  y
 
-Like your first submission, you can only re-submit _before the deadline_. Once the deadline passes, you cannot modify your submission.
+Like your first submission, you can only re-submit _before the deadline_. Once the deadline passes, you cannot modify your submission, not even if you use extensions.
+
+If you make a submission and, before the deadline, you realize you want to use an extension (and re-submit after the deadline with an extension), then you need to make sure you **cancel** your submission before the deadline.
+
+    chisubmit student assignment cancel-submit amr-borja p1a
+
+You will see something like this:
+
+    This is your existing submission for assignment pa1:
+    
+          Commit: 3bc2ab13a504393e12c48a3b8a56510a901329fd
+            Date: 2015-01-07 08:59:31
+         Message: Ok, really ready for submission now
+          Author: Borja Sotomayor <borja@cs.uchicago.edu>
+    
+    Are you sure you want to cancel this submission? (y/n):  y
+    
+    Your submission has been cancelled.
 
 ## Other useful chisubmit commands
 
@@ -185,4 +202,3 @@ Will show you information about the team, including the number of extensions rem
     Name: Programming Assignment 3
     Deadline: 2015-01-12 20:00:00-06:00
     NOT SUBMITTED
-
