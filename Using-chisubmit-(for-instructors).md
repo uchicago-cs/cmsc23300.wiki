@@ -41,4 +41,4 @@ This will run the tests 11 times for each team, and will produce a file named `p
 
 Next, load the test scores into chisubmit:
 
-        chisubmit instructor grading load-grades $ASSIGNMENT_ID Tests $CSV_FILE team $ASSIGNMENT_ID
+        chisubmit instructor grading load-grades $ASSIGNMENT_ID tests $CSV_FILE team $ASSIGNMENT_ID
