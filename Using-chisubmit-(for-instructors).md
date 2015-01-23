@@ -24,6 +24,21 @@ Create the grading rubrics:
 
 Skip the `--commit` option if you don't want the rubrics to be committed to the grading repos (this can be useful to test whether the rubrics are being correctly generated)
 
+Push the grading repos to the staging server:
+
+        chisubmit instructor grading add-rubrics --commit $ASSIGNMENT_ID
+
+
 ## Project 1 instructions
 
+Before generating the rubrics, you need to run the tests and load the scores from the tests into chisubmit.
 
+Run the tests with the `run_tests.sh` script from the instructors' repository:
+
+        ./run_tests.sh $COURSE_ID $ASSIGNMENT_ID
+
+This will run the tests 11 times for each team, and will produce a file named `p1X-YYYYMMDD-HHMMSS-grades.csv` (where `X` is `a`, `b`, or `c`, and `YYYYMMDD-HHMMSS` is the date when the file was generated).
+
+Next, load the test scores into chisubmit:
+
+        chisubmit instructor grading load-grades $ASSIGNMENT_ID Tests $CSV_FILE team $ASSIGNMENT_ID
