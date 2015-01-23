@@ -26,7 +26,7 @@ Skip the `--commit` option if you don't want the rubrics to be committed to the 
 
 Push the grading repos to the staging server:
 
-        chisubmit instructor grading add-rubrics --commit $ASSIGNMENT_ID
+        chisubmit instructor grading push-grading-branches --to-staging $ASSIGNMENT_ID
 
 
 ## Project 1 instructions
