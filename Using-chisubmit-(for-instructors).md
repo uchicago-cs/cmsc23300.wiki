@@ -28,6 +28,17 @@ Push the grading repos to the staging server:
 
         chisubmit instructor grading push-grading-branches --to-staging $ASSIGNMENT_ID
 
+## After the graders have finished grading
+
+Pull the grading branches:
+
+        chisubmit instructor grading pull-grading-branches --from-staging $ASSIGNMENT_ID
+
+Collect the grades from the rubrics:
+
+        chisubmit instructor grading collect-rubrics $ASSIGNMENT_ID
+
+Run with `--dry-run` if you just want to check what the grades are, without actually loading them into the chisubmit database.
 
 ## Project 1 instructions
 
