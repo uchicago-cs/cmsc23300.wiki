@@ -68,7 +68,7 @@ This page includes some basic instructions for graders on how to use `chisubmit`
 
 7. Validate the rubric with the following command:
 
-        chisubmit grader validate-rubrics $PROJECT --only <team-name>
+        chisubmit grader validate-rubrics $CNETID $PROJECT --only <team-name>
 
 8. Once you're done, `git add` the files you have modified, and commit like this:
 
