@@ -40,6 +40,10 @@ Collect the grades from the rubrics:
 
 Run with `--dry-run` if you just want to check what the grades are, without actually loading them into the chisubmit database.
 
+Check whether all the submissions have been graded:
+
+        chisubmit instructor grading show-grading-status $ASSIGNMENT_ID --by-grader
+
 ## Project 1 instructions
 
 Before generating the rubrics, you need to run the tests and load the scores from the tests into chisubmit.
