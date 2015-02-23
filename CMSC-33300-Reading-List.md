@@ -19,8 +19,8 @@ Monday, February 9, 3pm-4:30pm (Ryerson 276)
 Monday, February 23, 3pm-4:30pm (Ryerson 276)
 
 * V. Jacobson. 1988. [Congestion avoidance and control](http://dl.acm.org/citation.cfm?id=52356). In Symposium proceedings on Communications architectures and protocols (SIGCOMM '88), Vinton Cerf (Ed.). ACM, New York, NY, USA, 314-329. 
-* V. Jacobson. 1990. [Modified TCP Congestion Avoidance Algorithm](ftp://ftp.isi.edu/end2end/end2end-interest-1990.mail.), end2end-interest mailing list, April 30, 1990.
-* Kevin Fall and Sally Floyd. 1996. [Simulation-based comparisons of Tahoe, Reno and SACK TCP](http://dl.acm.org/citation.cfm?id=235162). SIGCOMM Comput. Commun. Rev. 26, 3 (July 1996), 5-21.
+* V. Jacobson. 1990. [Modified TCP Congestion Avoidance Algorithm](ftp://ftp.ee.lbl.gov/email/vanj.90apr30.txt), end2end-interest mailing list, April 30, 1990.
+* Kevin Fall and Sally Floyd. 1996. [Simulation-based comparisons of Tahoe, Reno and SACK TCP](http://home.iitj.ac.in/~ramana/sacks.pdf). SIGCOMM Comput. Commun. Rev. 26, 3 (July 1996), 5-21.
 
 ## Session 4: TCP (II)
 
