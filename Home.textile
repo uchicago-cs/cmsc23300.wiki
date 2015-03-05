@@ -16,6 +16,7 @@ h2. Projects
 
 * *Project 3: IP Router*
 ** "Project specification":https://github.com/uchicago-cs/simple-router/wiki
+** "FAQ":https://github.com/uchicago-cs/simple-router/wiki/FAQ
 
 h2. Examples
 
